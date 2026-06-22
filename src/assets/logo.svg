@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <style>
+      .first-text { font-family: 'Arial Black', Arial, sans-serif; font-weight: 900; font-size: 42px; }
+      .second-text { font-family: 'Arial', sans-serif; font-weight: 600; font-size: 42px; }
+    </style>
+  </defs>
+  
+  <!-- Background circle for First -->
+  <circle cx="42" cy="40" r="36" fill="#2563EB" opacity="0.1"/>
+  
+  <!-- First text -->
+  <text x="42" y="52" text-anchor="middle" class="first-text" fill="#2563EB">BD</text>
+  
+  <!-- Second text -->
+  <text x="80" y="52" class="second-text" fill="#1F2937">Martify</text>
+</svg>
